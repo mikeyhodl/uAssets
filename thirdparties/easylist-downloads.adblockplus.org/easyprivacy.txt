@@ -7368,6 +7368,7 @@ omni.soundestlink.com$image
 ||cosplaygalaxy.com^
 ||costumeoffers.com^
 ||costwinner.com^
+||countercommon.com^
 ||couponbright.com^
 ||couponrail.com^
 ||courageousbaby.com^
@@ -7448,6 +7449,7 @@ omni.soundestlink.com$image
 ||darngavel.com^
 ||dashingdrop.com^
 ||dataconsumed.com^
+||datagrapes.com^
 ||datapickles.com^
 ||datastoried.com^
 ||daybreaklights.com^
