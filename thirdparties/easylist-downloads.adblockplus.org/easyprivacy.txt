@@ -3521,6 +3521,7 @@ _WebVitalsReporter_
 /tracking.srv2.de/op/*$image
 /tracking/email.php
 /trcksp.
+/us.list-manage.com^*?e=*&c2id=$image
 /use1-track.atlassian.com/*
 /wf/open?upn=$image
 /wizrocketmail.net/r?$image
@@ -6152,7 +6153,6 @@ omni.soundestlink.com$image
 ||sodoit.com^$third-party
 ||soflopxl.com^$third-party
 ||softonic-analytics.net^$third-party
-||sojern.com^$third-party
 ||soko.ai^$third-party
 ||sokrati.com^$third-party
 ||sol-data.com^$third-party
@@ -6947,6 +6947,7 @@ omni.soundestlink.com$image
 ||artfulsavage.com^
 ||arthustler.net^
 ||articledemon.com^
+||artistdid.com^
 ||arubahello.com^
 ||askdriver.com^
 ||aspiringapples.com^
@@ -6992,6 +6993,7 @@ omni.soundestlink.com$image
 ||balloonbelieve.com^
 ||ballsbanana.com^
 ||balsamicpixels.com^
+||banalennui.com^
 ||bananabarrel.com^
 ||bandborder.com^
 ||bandboxprints.com^
@@ -7145,6 +7147,7 @@ omni.soundestlink.com$image
 ||browserguides.net^
 ||bruisebaseball.com^
 ||brunchforher.com^
+||brushedpoly.com^
 ||bubblyaction.com^
 ||bucketlistbob.com^
 ||buddycanvas.com^
@@ -7708,6 +7711,7 @@ omni.soundestlink.com$image
 ||felinesocial.com^
 ||femalecook.com^
 ||fencesync.com^
+||feralfop.com^
 ||fewjuice.com^
 ||fewkittens.com^
 ||fieldconfig.com^
@@ -7772,6 +7776,7 @@ omni.soundestlink.com$image
 ||flystranger.com^
 ||flysupercars.com^
 ||flyyoung.net^
+||focalvocabulary.com^
 ||focusfitwear.com^
 ||folderplan.com^
 ||followborder.com^
@@ -7908,6 +7913,7 @@ omni.soundestlink.com$image
 ||gridbelow.com^
 ||gridoffers.com^
 ||gripcorn.com^
+||gritrig.com^
 ||grocerycrew.com^
 ||grocerydog.com^
 ||groglog.com^
@@ -7953,6 +7959,7 @@ omni.soundestlink.com$image
 ||hayweb.net^
 ||hazmatworkshop.com^
 ||headbandeau.com^
+||headfresher.com^
 ||headydegree.com^
 ||healflowers.com^
 ||healthyclad.com^
@@ -8480,6 +8487,7 @@ omni.soundestlink.com$image
 ||onlinestarten.net^
 ||onlystreets.com^
 ||onlywoofs.com^
+||opalcut.com^
 ||opalquill.com^
 ||operationchicken.com^
 ||operationnail.com^
@@ -16099,7 +16107,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||change.org/api-proxy/-/et
 ||change.org/api-proxy/-/event_tracker
 ||channel.io/front/v*/channels/*/events
-||character.ai/scripts/googlefc-config.js
 ||chartkidmatt.com/nectar_analytics
 ||chartkidmatt.com/page_view
 ||chase.com/apps/services/clientBeacon.html
@@ -18560,7 +18567,7 @@ bolighub.dk##+js(acs, document.getElementsByTagName, gtm.js)
 ||static.chartbeat.com/js/chartbeat.js$redirect=chartbeat.js,script
 ||static.chartbeat.com/js/chartbeat_mab.js$redirect=chartbeat.js,script
 ! Admiral
-birdsandblooms.com,familyhandyman.com,krem.com,rd.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
+birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,rd.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
 tweaktown.com##+js(acis, decodeURI, QS02)
 iphoneincanada.ca##+js(acs, document.createElement, __apNoHold)
 247sports.com,al.com,arstechnica.com,bringmethenews.com,cattime.com,cbr.com,cheatsheet.com,collider.com,comingsoon.net,crooksandliars.com,cwtv.com,dogtime.com,esportstales.com,forums.hfboards.com,freep.com,fresnobee.com,gamerant.com,gbatemp.net,golfdigest.com,grabify.link,hancinema.net,hemmings.com,howtogeek.com,ijr.com,informazionefiscale.it,inquirer.net,insider-gaming.com,knowyourmeme.com,magesypro.pro,makeuseof.com,mlive.com,money.it,motorbiscuit.com,movieweb.com,nationalreview.com,nbcnews.com,neopets.com,nofilmschool.com,nypost.com,omg.blog,order-order.com,oregonlive.com,pcwelt.de,pennlive.com,playstationlifestyle.net,pwinsider.com,savvytime.com,screenrant.com,siliconera.com,simpleflying.com,sporcle.com,stealthoptional.com,techlicious.com,technicpack.net,thedraftnetwork.com,thefashionspot.com,thegamer.com,thelayoff.com,thenerdstash.com,theprovince.com,titantv.com,topspeed.com,twinfinite.net,videogamer.com,webmail.wiki,wnd.com,worldpopulationreview.com,wral.com,wrestlezone.com,wrestlinginc.com,xda-developers.com##+js(acs, document.createElement, admiral)
