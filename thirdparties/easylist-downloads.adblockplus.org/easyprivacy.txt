@@ -6900,6 +6900,7 @@ omni.soundestlink.com$image
 ||airfryertricks.com^
 ||airplanecoffee.com^
 ||ak0gsh40.com^
+||alchemyjewels.com^
 ||alertgraph.com^
 ||aliasanvil.com^
 ||alikeaddition.com^
@@ -7063,6 +7064,7 @@ omni.soundestlink.com$image
 ||bigfishapparel.com^
 ||biggerbling.com^
 ||bighornbasin.net^
+||bigpawdesigns.com^
 ||bigpicframing.com^
 ||bigwetbrush.com^
 ||bigworldfashion.com^
@@ -7427,6 +7429,7 @@ omni.soundestlink.com$image
 ||crowdedmass.com^
 ||cruisetourist.com^
 ||crunchcontrol.com^
+||cryptcal.com^
 ||crypticgenius.com^
 ||crystalboulevard.com^
 ||crystaldewfarm.com^
@@ -7569,6 +7572,7 @@ omni.soundestlink.com$image
 ||dq95d35.com^
 ||dragcal.com^
 ||dragonbats.com^
+||dragonlace.net^
 ||dragontamer.net^
 ||drainpaste.com^
 ||dramajib.com^
