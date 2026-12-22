@@ -1228,6 +1228,7 @@
 /gtm/gtm-
 /gtm4wp-$script
 /gtmDataLayer.js
+/gtmetrics/*
 /gtmTracking.js
 /gv-analytics/riveted.js
 /h.gif?
@@ -7355,6 +7356,7 @@ omni.soundestlink.com$image
 ||comfortablecheese.com^
 ||commitlogs.com^
 ||commswap.com^
+||commzen.com^
 ||comparereaction.com^
 ||compilework.com^
 ||condemnedcomb.com^
@@ -11339,6 +11341,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||assets.apollo.io/micro/website-tracker/
 ||assets.hearstapps.com/commerce/release/affiliate-bundle.
 ||assets.jimstatic.com/at.js
+||assets.mailerlite.com/jsonp/*/track-view
 ||assets.market-storefront.envato-static.com/storefront/assets/gtm_measurements-
 ||assets.minutemediacdn.com/mm-cwv-tracker/
 ||assets.moneymade.io/js/fp.min.js
@@ -11897,6 +11900,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||dealerfire.com/analytics/
 ||debales.ai/api/analytic/
 ||debales.ai/ingest/
+||delivery.consentmanager.net/delivery/consent.php?id=$image
 ||delivra.com/tracking/$third-party
 ||dell.com/TAG/tag.aspx?$third-party
 ||delvenetworks.com/player/plugins/analytics/
@@ -15996,6 +16000,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||analytics.ticketmaster.
 ||analytics.tomato.gg^
 ||analytics.tradedoubler.com^
+||analytics.twitter.com^
 ||analytics.vedantu.com^
 ||analytics.vgtimes.com^
 ||analytics.vinovo.si^
@@ -17105,6 +17110,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||metrics.syf.com^
 ||metrics.ted.com^
 ||metrics.th.gl^
+||metrics.tresorit.com^
 ||metrics.vinted.lt^
 ||metricsishare.rediff.com^
 ||metro.co.uk/base/rta/
@@ -18175,6 +18181,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||web.snapchat.com/web-analytics-v2/web/events
 ||web.whatsapp.com/wam
 ||webapi.3cx.com^
+||webapi.tresorit.com/v1/weblogformdata/
 ||webbff.eu.4game.com/api/exporter/events
 ||webd-assets.cdn4dd.com/s.js$domain=doordash.com
 ||weblog.flyasiana.com^
