@@ -7698,6 +7698,7 @@ omni.soundestlink.com$image
 ||executeknowledge.com^
 ||exhibitsneeze.com^
 ||existholistic.com^
+||existingwell.com^
 ||exitblocked.com^
 ||expansioneggnog.com^
 ||expertfang.com^
@@ -7707,6 +7708,7 @@ omni.soundestlink.com$image
 ||extraliner.com^
 ||extralocker.com^
 ||extramonies.com^
+||extrataco.com^
 ||exuberantedge.com^
 ||fabcharting.com^
 ||fabledglory.com^
