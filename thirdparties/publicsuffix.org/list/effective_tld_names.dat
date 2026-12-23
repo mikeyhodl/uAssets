@@ -5,8 +5,8 @@
 // Please pull this list from, and only from https://publicsuffix.org/list/public_suffix_list.dat,
 // rather than any other VCS sites. Pulling from any other URL is not guaranteed to be supported.
 
-// VERSION: 2026-12-21_22-43-41_UTC
-// COMMIT: d729554e29b6cf14f822b83daea8bcfd79b81df3
+// VERSION: 2026-12-22_15-21-24_UTC
+// COMMIT: fe28800c4579a7f3e65de62170b99e847a0c4f8e
 
 // Instructions on pulling and using this list can be found at https://publicsuffix.org/list/.
 
@@ -13014,6 +13014,10 @@ feste-ip.net
 knx-server.net
 static-access.net
 
+// Cosmic Rocks Ltd. : https://merka.space
+// Submitted by Cosmic Rocks Security <security@merka.space>
+merka.space
+
 // Craft Docs Ltd : https://www.craft.do/
 // Submitted by Zsombor Fuszenecker <security@craft.do>
 craft.me
@@ -14786,6 +14790,10 @@ kiloapps.io
 kinghost.net
 uni5.net
 
+// Kleap Technologies SA : https://kleap.co
+// Submitted by Eliott Dupuy <security@kleap.io>
+kleap.io
+
 // Kliv : https://kliv.dev
 // Submitted by Anders Olsson <security@kliv.dev>
 kliv.site
@@ -15039,6 +15047,10 @@ hb.cldmail.ru
 // Submitted by Bob Gordon <public-suffix-list@mailerlite.com>
 mailerpage.io
 subscribepage.io
+
+// MAJORISO Inc. : https://www.majoriso.com/
+// Submitted by MAJORISO Security <security@onmajoriso.com>
+onmajoriso.com
 
 // MathWorks : https://www.mathworks.com/
 // Submitted by Emily Reed <psl-maintainers@groups.mathworks.com>
@@ -15699,9 +15711,11 @@ opencraft.hosting
 
 // OpenHost : https://registry.openhost.uk
 // Submitted by OpenHost Registry Team <support@openhost.uk>
+co.cv
 16-b.it
 32-b.it
 64-b.it
+pride.moe
 
 // OpenResearch GmbH : https://openresearch.com/
 // Submitted by Philipp Schmid <ops@openresearch.com>
@@ -16316,10 +16330,6 @@ schokokeks.net
 gov.scot
 service.gov.scot
 mygov.scot
-
-// Scry Security : http://www.scrysec.com
-// Submitted by Shante Adam <shante@skyhat.io>
-scrysec.com
 
 // Scrypted : https://scrypted.app
 // Submitted by Koushik Dutta <public-suffix-list@scrypted.app>
