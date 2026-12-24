@@ -7878,6 +7878,7 @@ omni.soundestlink.com$image
 ||friendlycrayon.com^
 ||friendlyfold.com^
 ||friendlylook.com^
+||friskyfever.com^
 ||frogator.com^
 ||fronttoad.com^
 ||frozekitchen.com^
@@ -7891,7 +7892,9 @@ omni.soundestlink.com$image
 ||fumblingform.com^
 ||functionalcrown.com^
 ||functionalfeather.com^
+||fundguidebook.com^
 ||funkpit.com^
+||funnyhobby.com^
 ||funoverbored.com^
 ||funoverflow.com^
 ||funtoyplanet.com^
@@ -8946,6 +8949,7 @@ omni.soundestlink.com$image
 ||rollconnection.com^
 ||roosteasy.com^
 ||roseincome.com^
+||rotproof.com^
 ||rottenray.com^
 ||routebug.com^
 ||rovememoirs.com^
@@ -9096,6 +9100,7 @@ omni.soundestlink.com$image
 ||shockinggrass.com^
 ||shockingship.com^
 ||shoeboxclubhouse.com^
+||showntour.com^
 ||showsteel.com^
 ||shredform.com^
 ||shredquiz.com^
@@ -17040,6 +17045,8 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||log.hypebeast.com^
 ||log.klook.com^
 ||log.quora.com^
+||log.shortbread.analytics.console.aws.a2z.com^
+||log.shortbread.console.api.aws^
 ||log.snapdeal.com^
 ||log.strawpoll.com^
 ||log.webnovel.com^
@@ -17980,6 +17987,8 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||toms.com/*/FacebookCAPI-Event
 ||toms.com/*/PinterestCAPI-Event
 ||tongji-res.meizu.com^
+||tools.shortbread.analytics.console.aws.a2z.com^
+||tools.shortbread.panorama.console.api.aws^
 ||top.gg/api/auctions/i
 ||top.wn.com^
 ||torbobit.net/js/analytics/
