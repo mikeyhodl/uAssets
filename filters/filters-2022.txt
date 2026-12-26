@@ -3239,7 +3239,6 @@ soranews24.com###custom_html-2 div.ad300x250
 rocketnews24.com,soranews24.com,youpouch.com##+js(set-attr, .lazy, src, [data-sco-src])
 rocketnews24.com,soranews24.com,youpouch.com##div[id$="content"] img.lazy:style(opacity: 1 !important;)
 rocketnews24.com,soranews24.com,youpouch.com##div[id^="post-"]:remove-class(hidden_share)
-youpouch.com##.post-content img.lazy:style(opacity: 1 !important;)
 
 ! https://github.com/AdguardTeam/AdguardFilters/issues/132814
 @@||amazon-adsystem.com/aax2/apstag.js$script,redirect-rule,domain=youpouch.com
