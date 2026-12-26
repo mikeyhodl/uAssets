@@ -38,7 +38,7 @@ play.xpass.top##+js(acs, document.createElement, document.head||)
 ! https://github.com/uBlockOrigin/uBlock-discussions/discussions/790#discussioncomment-18269306
 ! https://github.com/uBlockOrigin/uAssets/issues/36049
 !#if !ext_ubol
-/^https:\/\/[-0-9a-z]{4,}\.(?:com|org)\/\d{1,2}\/[0-9a-f]{32}(?:\?[a-z]+=\d+)$/$script,3p,match-case,to=com|org
+/^https:\/\/[-0-9a-z]{4,}\.(?:com|org)\/\d{1,2}\/[0-9a-f]{32}(?:\?[a-z]+=\d+)?$/$script,3p,match-case,to=com|org
 !#else
 /^https:\/\/[-0-9a-z]{4,}\.(com|org)\/\d{1,2}\/[0-9a-f]{23,}\b/$script,3p,match-case,to=com|org
 !#endif
