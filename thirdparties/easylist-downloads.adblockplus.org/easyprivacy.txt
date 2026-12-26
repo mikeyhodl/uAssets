@@ -7907,6 +7907,7 @@ omni.soundestlink.com$image
 ||funoverbored.com^
 ||funoverflow.com^
 ||funtoyplanet.com^
+||funwithamber.com^
 ||furiousvinyl.com^
 ||furryfork.com^
 ||fusedcontent.com^
@@ -8117,6 +8118,7 @@ omni.soundestlink.com$image
 ||hypnoticwound.com^
 ||hystericalcloth.com^
 ||hystericalfinger.com^
+||icebinder.com^
 ||icywinter.com^
 ||ideamornings.com^
 ||idlecollect.com^
@@ -8245,6 +8247,7 @@ omni.soundestlink.com$image
 ||landwestern.com^
 ||largebrass.com^
 ||largetony.com^
+||lashparlor.com^
 ||lastanonymous.com^
 ||lasttaco.com^
 ||laughcloth.com^
@@ -8282,6 +8285,7 @@ omni.soundestlink.com$image
 ||limitowl.com^
 ||limotrolley.com^
 ||linkmil.com^
+||linkpremiere.com^
 ||linksoutside.com^
 ||linkstable.com^
 ||littlegeese.com^
