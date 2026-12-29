@@ -7251,10 +7251,12 @@ omni.soundestlink.com$image
 ||carbongarden.net^
 ||carcheetah.com^
 ||carconqueror.com^
+||cardcolleague.com^
 ||cardcoyote.com^
 ||cardmanor.com^
 ||cardmethod.com^
 ||cardproducer.com^
+||cardscouting.com^
 ||carefuldolls.com^
 ||cargrasp.com^
 ||caringcast.com^
@@ -7325,6 +7327,7 @@ omni.soundestlink.com$image
 ||cinemafair.com^
 ||circascope.com^
 ||circlelevel.com^
+||cispromos.com^
 ||citizensactive.com^
 ||citydeal.net^
 ||clammychicken.com^
@@ -11060,6 +11063,12 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||ade.googlesyndication.com^
 ||adfox.yandex.ru^
 ||adlog.com.com^
+||adnz.co/api/ws-clickstream-collector/
+||adnz.co/api/ws-convey/
+||adnz.co/api/ws-visitor/
+||adnz.co/cis/
+||adnz.co/semantiq/
+||adnz.co/yaleo/track/
 ||adobedc.net/collector/
 ||adora-cdn.com/adora-start.js
 ||ads-tracking.beop.io^
@@ -11659,6 +11668,10 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cdn-js.xyz/code?
 ||cdn-staging.delivr.ai/pixels/
 ||cdn.9gtb.com^
+||cdn.adnz.co/channel-host/
+||cdn.adnz.co/convey-scripts/
+||cdn.adnz.co/oneid/
+||cdn.adnz.co/viewability-tracker/
 ||cdn.app.cfigroup.com/webmon/$script
 ||cdn.clkmc.com/cmc.js
 ||cdn.cuty.io/fps.js
