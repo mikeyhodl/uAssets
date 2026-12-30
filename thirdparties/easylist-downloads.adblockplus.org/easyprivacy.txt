@@ -1343,6 +1343,7 @@
 /indextools.js
 /ingest/array/*/config.js
 /ingest/e/*$~third-party,xmlhttprequest
+/ingest/event?
 /ingest/i/v0/*
 /init?*&fallbackUserId=
 /inline-pixel.js
@@ -7593,6 +7594,7 @@ omni.soundestlink.com$image
 ||distributionpocket.com^
 ||distributiontomatoes.com^
 ||disturbedquiet.com^
+||divadd.com^
 ||dockdigestion.com^
 ||dockerverse.com^
 ||documentstock.com^
@@ -7634,6 +7636,7 @@ omni.soundestlink.com$image
 ||dualping.com^
 ||duckshelf.com^
 ||duetcode.com^
+||durablepromo.com^
 ||dusthorses.com^
 ||dustydime.com^
 ||dustyhammer.com^
@@ -8080,6 +8083,7 @@ omni.soundestlink.com$image
 ||helpflame.com^
 ||helpingbits.com^
 ||hensonempire.com^
+||hexcask.com^
 ||heycomputers.com^
 ||heycrate.com^
 ||heyhotshots.com^
@@ -8853,6 +8857,7 @@ omni.soundestlink.com$image
 ||puritytowers.com^
 ||purposepipe.com^
 ||pursuitwomen.com^
+||pyramidarts.net^
 ||q20jqurls0y7gk8.info^
 ||quadquality.com^
 ||quantifygolf.com^
@@ -9125,6 +9130,7 @@ omni.soundestlink.com$image
 ||sendingspire.com^
 ||seniordynamic.com^
 ||senscal.com^
+||sensorysurvey.com^
 ||sentinelp.com^
 ||sentrymagic.com^
 ||separatesort.com^
