@@ -7449,6 +7449,7 @@ omni.soundestlink.com$image
 ||couponbright.com^
 ||couponrail.com^
 ||courageousbaby.com^
+||coursecolors.com^
 ||coverlayer.com^
 ||cowbelltime.com^
 ||cowboyskid.com^
@@ -7904,6 +7905,7 @@ omni.soundestlink.com$image
 ||fourlevelsgame.com^
 ||fourpawsahead.com^
 ||foxlagoon.com^
+||foxstacks.net^
 ||frailfruit.com^
 ||framebanana.com^
 ||franksfloral.com^
@@ -7921,6 +7923,7 @@ omni.soundestlink.com$image
 ||friendlylook.com^
 ||friskyfever.com^
 ||frogator.com^
+||fromscratchmag.com^
 ||fronttoad.com^
 ||frozekitchen.com^
 ||frugalfiestas.com^
@@ -7932,6 +7935,7 @@ omni.soundestlink.com$image
 ||fullpeek.com^
 ||fullrestore.net^
 ||fumblingform.com^
+||funbabyshower.com^
 ||functionalcrown.com^
 ||functionalfeather.com^
 ||fundguidebook.com^
@@ -7981,6 +7985,7 @@ omni.soundestlink.com$image
 ||gistbecause.com^
 ||gitcrumbs.com^
 ||givevacation.com^
+||gladiatordab.com^
 ||gladysway.com^
 ||glamhawk.com^
 ||glasscoyote.com^
@@ -8256,6 +8261,7 @@ omni.soundestlink.com$image
 ||kartbarriersystem.com^
 ||keenquill.com^
 ||kernellife.com^
+||keyclubs.com^
 ||keymono.net^
 ||kidpowers.com^
 ||kidrobotgames.com^
@@ -9040,6 +9046,7 @@ omni.soundestlink.com$image
 ||rubymoonwinery.com^
 ||rubyswinehouse.com^
 ||ruralrobin.com^
+||rushkit.net^
 ||rusticfrench.com^
 ||rusticprice.com^
 ||ruthlessdegree.com^
@@ -9248,6 +9255,7 @@ omni.soundestlink.com$image
 ||slopesoap.com^
 ||smallershops.com^
 ||smartbuildnow.com^
+||smartlifecafe.com^
 ||smashquartz.com^
 ||smashshoe.com^
 ||smashsurprise.com^
@@ -9322,6 +9330,7 @@ omni.soundestlink.com$image
 ||specialreview.net^
 ||specialscissors.com^
 ||specialtypin.com^
+||specialyeti.com^
 ||speciesjewelry.com^
 ||spectacularstamp.com^
 ||speedhelper.com^
@@ -9763,6 +9772,7 @@ omni.soundestlink.com$image
 ||viowrel.com^
 ||viralfoodie.net^
 ||virtualvincent.com^
+||visitthefix.com^
 ||vistacool.net^
 ||visualcommservices.com^
 ||vividcache.com^
