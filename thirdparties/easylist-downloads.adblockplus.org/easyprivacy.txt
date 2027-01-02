@@ -7365,6 +7365,7 @@ omni.soundestlink.com$image
 ||clovehall.com^
 ||cloverkeys.com^
 ||clumsycar.com^
+||clustershy.com^
 ||clutchcourses.com^
 ||coachingalerts.com^
 ||coachingprep.com^
@@ -7765,6 +7766,7 @@ omni.soundestlink.com$image
 ||fabulousbooking.com^
 ||facilitatebreakfast.com^
 ||fadedsnow.com^
+||faileveryday.com^
 ||fairfeeling.com^
 ||fairiesbranch.com^
 ||fairygaze.com^
@@ -7856,6 +7858,7 @@ omni.soundestlink.com$image
 ||flameuncle.com^
 ||flashtexting.com^
 ||flatpebble.com^
+||flauntsocial.com^
 ||fleathecat.com^
 ||flightark.com^
 ||flimsycircle.com^
@@ -7967,6 +7970,7 @@ omni.soundestlink.com$image
 ||gaslessgrapes.com^
 ||gaudyairplane.com^
 ||gearbubbles.com^
+||gearhero.net^
 ||geckohost.net^
 ||geekactive.com^
 ||geekbackyard.com^
@@ -8959,6 +8963,7 @@ omni.soundestlink.com$image
 ||recipediner.com^
 ||recipepile.net^
 ||recipepin.com^
+||recklesscoffee.com^
 ||reconditeprison.com^
 ||reconditerespect.com^
 ||recyclehits.com^
@@ -9266,6 +9271,7 @@ omni.soundestlink.com$image
 ||smallershops.com^
 ||smartbuildnow.com^
 ||smartlifecafe.com^
+||smashingants.com^
 ||smashquartz.com^
 ||smashshoe.com^
 ||smashsurprise.com^
@@ -13143,6 +13149,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||paypalobjects.com^*/pixel.gif
 ||pbd.yahoo.com/data/analytics
 ||pbjs-stream.bydata.com^
+||pbjs.mobkoi.com/pixeliframe?
 ||pbs.yahoo.com/setuid
 ||pc161021.com/scripts/noui/eventlogger.js
 ||pc161021.com/scripts/noui/StatProvider.js
@@ -14482,6 +14489,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||d2oh4tlt9mrke9.cloudfront.net^
 ||d2pozfvrp52dk4.cloudfront.net^
 ||d2pt12ct4kmq21.cloudfront.net^
+||d2q7q67367cbre.cloudfront.net^
 ||d2r1yp2w7bby2u.cloudfront.net^
 ||d2rnkf2kqy5m6h.cloudfront.net^
 ||d2t77mnxyo7adj.cloudfront.net^
@@ -17157,6 +17165,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||lg.com/m5vgrhz/
 ||lg.com/t54xgrj/
 ||lgforbes.akamaized.net/rtblog.php?
+||libertycity.net/js/2fa/fp.min.js
 ||libhunt.com/api/ahoy/event
 ||librato-collector.genius.com^
 ||lightstep.medium.systems^*/reports
@@ -55783,6 +55792,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||sncf-connect.com/bff/api/v1/t/events
 ||sofoot.com/home/stats
 ||space-blogs.net/include/counter/
+||sst.gocar.be^
 ||sstm.sport2000.fr^
 ||sta.wawacity.
 ||sta.zone-telechargement.
