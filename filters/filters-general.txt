@@ -4005,7 +4005,8 @@ abczdrowie.pl,allani.pl,autokrata.pl,autokult.pl,biztok.pl,dzieci.pl,easygo.pl,e
 
 ! https://github.com/uBlockOrigin/uAssets/issues/31113
 poczta.o2.pl,poczta.wp.pl##*:matches-css-after(content:/K/):upward(1)
-poczta.o2.pl,poczta.wp.pl##.d_flex.flex-d_column.h_full.pos_relative
+! https://github.com/uBlockOrigin/uAssets/issues/36148
+! poczta.o2.pl,poczta.wp.pl##.d_flex.flex-d_column.h_full.pos_relative
 
 ! https://github.com/uBlockOrigin/uAssets/issues/31133
 @@||strimek.tv^$ghide
